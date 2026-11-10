@@ -1,0 +1,43 @@
+{
+  "eda": {
+    "n_rows": 1797,
+    "n_cols": 65,
+    "n_classes": 10,
+    "missing_values": 0,
+    "class_distribution": {
+      "0": 178,
+      "1": 182,
+      "2": 177,
+      "3": 183,
+      "4": 181,
+      "5": 182,
+      "6": 181,
+      "7": 179,
+      "8": 174,
+      "9": 180
+    }
+  },
+  "evaluation": {
+    "best_model": "LogisticRegression",
+    "models": {
+      "LogisticRegression": {
+        "accuracy": 0.9722,
+        "precision": 0.9724,
+        "recall": 0.9722,
+        "f1": 0.9722
+      },
+      "RandomForest": {
+        "accuracy": 0.9639,
+        "precision": 0.9644,
+        "recall": 0.9639,
+        "f1": 0.9636
+      },
+      "HistGradientBoosting": {
+        "accuracy": 0.9583,
+        "precision": 0.959,
+        "recall": 0.9583,
+        "f1": 0.9579
+      }
+    }
+  }
+}
